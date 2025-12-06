@@ -1,0 +1,5 @@
+"""
+SignMate Backend application package.
+"""
+
+
